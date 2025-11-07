@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ronnel V. Sevilla | Portfolio</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #218931, #1d7430);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #333;
+            position: relative;
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            list-style: none;
+            transition: max-height 0.4s ease;
+        }
+
+        .nav-links a {
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 1px;
+            display: block;
+            transition: background 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: #218931;
+        }
+
+        /* Menu Button */
+        .menu-btn {
+            display: none;
+            cursor: pointer;
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 28px;
+            height: 20px;
+        }
+
+        .menu-btn div {
+            background-color: white;
+            height: 3px;
+            width: 100%;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        /* Toggle Animation */
+        .menu-btn.active div:nth-child(1) {
+            transform: rotate(45deg) translateY(8px);
+        }
+
+        .menu-btn.active div:nth-child(2) {
+            opacity: 0;
+        }
+
+        .menu-btn.active div:nth-child(3) {
+            transform: rotate(-45deg) translateY(-8px);
+        }
+
+        /* Hide menu for mobile initially */
+        @media (max-width: 768px) {
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+                max-height: 0;
+                overflow: hidden;
+            }
+
+            .nav-links.active {
+                max-height: 200px;
+            }
+
+            .menu-btn {
+                display: flex;
+            }
+        }
+
+        /* Sections */
+        section {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #218931;
+            margin-bottom: 30px;
+            font-size: 2em;
+        }
+
+        /* About Section */
+        .about {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .about:hover {
+            transform: translateY(-5px);
+        }
+
+        .about img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 4px solid #218931;
+        }
+
+        .about p {
+            font-size: 1.1em;
+            margin-top: 10px;
+        }
+
+        /* Contact Section */
+        .contact {
+            text-align: center;
+            background: #218931;
+            color: white;
+            padding: 50px 20px;
+            border-radius: 10px;
+        }
+
+        .contact a {
+            color: #ffdd57;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            margin-top: 40px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Ronnel V. Sevilla</h1>
+        <p>Web Developer | IT Student | Designer</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="menu-btn" id="menu-btn">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about">
+            <img src="rona.jpg" alt="Ronnel Sevilla Photo">
+            <p>Hello! I'm <strong>Ronnel V. Sevilla</strong>, a passionate web developer dedicated to creating modern, responsive, and user-friendly websites. I enjoy turning ideas into clean, functional designs using HTML, CSS, and JavaScript. My goal is to deliver seamless experiences that look great on every device.And I also like exploring thing and willing to learn new things.I Am also a student of the university of the cordilleras and taking information in technology major in web development.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="contact">
+            <p>Interested in working together or have a project idea?</p>
+            <p>Email me at <a href="mailto:ronnelvarona211@email.com">ronnelvarona211@email.com</a></p>
+            <p>Connect with me on 
+                <a href="#">LinkedIn</a> | 
+                <a href="#">GitHub</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Ronnel Sevilla | All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript for Menu Toggle -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const navLinks = document.getElementById('nav-links');
+
+        menuBtn.addEventListener('click', () => {
+            menuBtn.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>
